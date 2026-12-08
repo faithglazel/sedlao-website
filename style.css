@@ -223,3 +223,18 @@ footer p:first-child {
     box-sizing: border-box;
     resize: none;
 }
+.more-products {
+    display: none;
+}
+.products {
+    flex-wrap: wrap;
+}
+
+.featured button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #B73525;
+    color: white;
+    border: none;
+}

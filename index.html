@@ -51,21 +51,38 @@
                 <img src="images/pandesal.png" alt="Pandesal">
                 <h3>Pandesal</h3>
                 <p>A soft, slightly sweet Filipino bread roll coated in fine breadcrumbs.</p>
+                <p>Price: 5 PHP</p>
             </div>
 
             <div class="product">
                 <img src="images/cheesebread.png" alt="Cheese Bread">
                 <h3>Cheese Bread</h3>
                 <p>A soft, golden-brown Filipino bread roll filled with a savory cheese strip inside.</p>
+                <p>Price: 10 PHP</p>
             </div>
 
             <div class="product">
                 <img src="images/ensaymada.png" alt="Ensaymada">
                 <h3>Ensaymada</h3>
                 <p>A soft, sweet Filipino spiral pastry topped with butter, sugar, and grated cheese.</p>
+                <p>Price: 10 PHP</p>
             </div>
 
+            <div class="product more-products">
+                <img src="images/marble.png" alt="Marble">
+                <h3>Marble Cupcake</h3>
+                <p>A delicious and soft cupcake.</p>
+                <p>Price: 6 PHP</p>
+            </div>
+
+            <div class="product more-products">
+                <img src="images/torta.png" alt="Torta">
+                <h3>Torta</h3>
+                <p>A sweet and freshly baked torta.</p>
+                <p>Price: 10 PHP</p>
+            </div>
         </div>
+        <button onclick="showProducts()">View More</button>
     </section>
 
     <section class="branches" id="branches">
@@ -143,5 +160,14 @@
     <p>&copy; 2026 Julie's Bakeshop. All rights reserved.</p>
     <p>Developed by: Faith Glazel T. Sedlao</p>
 </footer>
+
+<script>
+function showProducts() {
+    document.querySelectorAll(".more-products").forEach(product => {
+        product.style.display = "block";
+    });
+}
+</script>
+</script>
 </body>
 </html>

@@ -42,11 +42,27 @@ nav a {
 }
 
 .home {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(177, 120, 79, 0.3)), url("images/welcome.jpg");    background-size: cover;
+    background-image: linear-gradient(rgba(235, 180, 180, 0.5), rgba(177, 120, 79, 0.3)), url("images/welcome.jpg");    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     text-align: center;
     padding: 80px 40px;
+}
+
+.home h2{
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.home p{
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.home h2,
+.home p,
+.home a {
+    font-family: Arial, sans-serif;
+    font-weight: 700 !important;
+    color: rgb(255, 255, 255);
 }
 
 .intro, .featured {

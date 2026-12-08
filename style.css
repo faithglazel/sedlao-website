@@ -42,9 +42,11 @@ nav a {
 }
 
 .home {
-    background-color: #E8C995;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(177, 120, 79, 0.3)), url("images/welcome.jpg");    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     text-align: center;
-    padding: 40px;
+    padding: 80px 40px;
 }
 
 .intro, .featured {

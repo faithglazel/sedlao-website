@@ -185,3 +185,7 @@ footer p:first-child {
         font-size: 24px;
     }
 }
+
+#branches {
+    background-color: #E8C995;
+}

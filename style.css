@@ -191,8 +191,10 @@ footer p:first-child {
 }
 
 #branches {
+    text-align: center;
     background-color: #E8C995;
 }
+
 
 .about {
     background-color: #e8d7ba;
@@ -209,6 +211,18 @@ footer p:first-child {
 .contact input, .contact textarea {
     padding: 10px;
     margin: 5px;
+}
+
+.contact form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact input {
+    display: inline-block;
+    margin: 10px;
 }
 
 .contact button {

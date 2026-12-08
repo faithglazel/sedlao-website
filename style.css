@@ -189,3 +189,9 @@ footer p:first-child {
 #branches {
     background-color: #E8C995;
 }
+
+.about {
+    background-color: #e8d7ba;
+    text-align: center;
+    padding: 40px 20px;
+}

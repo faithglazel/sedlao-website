@@ -2,17 +2,12 @@
 body {
     font-family: Poppins;
     background-color: #FFF8E7;
-<<<<<<< HEAD
     color: #7f4e37;
-=======
-    color: #4A2818;
->>>>>>> bbb20f48ca9f77f5dd6bcfc8df9f233e980c9470
     margin: 0;
 }
 
 header {
-<<<<<<< HEAD
-    background-color: #744835;
+    background-color: #72422d;
     color: white;
     padding: 7px;
     position: sticky;
@@ -22,15 +17,6 @@ header {
 
 .logo h1{
     color:#ffffff
-=======
-    background-color: #6B351E;
-    color: white;
-    padding: 15px;
-}
-
-.logo h1{
-    color:#e01e04
->>>>>>> bbb20f48ca9f77f5dd6bcfc8df9f233e980c9470
 }
 
 .logo {

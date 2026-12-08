@@ -238,3 +238,20 @@ footer p:first-child {
     color: white;
     border: none;
 }
+
+.order {
+    text-align: center;
+    padding: 30px;
+}
+
+.order input, .order select {
+    padding: 10px;
+    margin: 5px;
+}
+
+.order button {
+    background-color: #B73525;
+    color: white;
+    padding: 10px;
+    border: none;
+}
